@@ -1,0 +1,264 @@
+body {
+    font-family: 'Garamond', serif;
+    background-color: #f8f8f8;
+    color: #333;
+    min-width: 450px;
+}
+
+header {
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 2.5em;
+    margin: 10px;
+    font-weight: bold;
+}
+
+footer {
+    padding: 20px;
+    text-align: center;
+}
+
+nav {
+    background-color: #007bff;
+    border: 1px solid white;
+    border-radius: 10px;
+    padding: 10px 20px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+nav li {
+    margin: 10px;
+    flex: 1 0 auto;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 12px;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+nav a:hover {
+    background-color: #0069d9;
+    transform: scale(1.1);
+}
+
+.startseite {
+    padding: 10px;
+    border: 1px solid #000000;
+    border-radius: 10px;
+    align-content: center;
+}
+
+.startseite img {
+    width: 100%;
+    height: auto;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.speisekarte {
+    border: 1px solid #000000;
+    border-radius: 10px;
+    padding: 20px;
+    align-content: center;
+}
+
+.pizza-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    padding: 20px;
+    align-content: center;
+}
+
+.pizza-item {
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 20px;
+    transition: all 0.3s ease;
+    max-height: 300px;
+    max-width: 300px;
+}
+
+.pizza-item:hover {
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+    transform: translateY(-5px);
+    cursor: pointer;
+}
+
+.pizza-item img {
+    width: 100%;
+    height: auto;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.pizza-item p {
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+.warenkorb-icon {
+    float: right;
+    top: 10px;
+    right: 10px;
+    cursor: pointer;
+}
+
+.warenkorb-icon img {
+    width: 40px;
+    height: 40px;
+}
+
+.warenkorb-inhalt {
+    display: none;
+    float: right;
+    top: 60px;
+    right: 10px;
+    background-color: #f8f8f8;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    min-width: 300px;
+    max-width: 80%;
+    max-height: 80vh;
+    overflow-y: auto;
+
+}
+
+.warenkorb-inhalt h3 {
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.warenkorb-inhalt select {
+    width: 90%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+}
+
+.warenkorb-inhalt button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-right: 5px;
+    margin-top: 8px;
+}
+
+.warenkorb-inhalt button:hover {
+    background-color: #0069d9;
+}
+
+.warenkorb-inhalt p {
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.warenkorb-inhalt #cartPrice {
+    color: #dc3545;
+}
+
+.warenkorb-inhalt #addressInput {
+    width: 90%;
+    padding: 10px;
+    margin-top: 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.warenkorb-inhalt #orderButton {
+    background-color: #28a745;
+}
+
+.warenkorb-inhalt #orderButton:hover {
+    background-color: #218838;
+}
+
+.warenkorb-inhalt #orderButton:disabled {
+    background-color: #6c757d;
+    cursor: default;
+}
+
+.bestellung-liste {
+    display: grid;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    padding: 0;
+    align-content: center;
+}
+
+.bestellung-item {
+    padding: 10px;
+}
+
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 2em;
+    }
+
+    nav ul {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    nav li {
+        margin: 5px 0;
+    }
+
+    .speisekarte {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .speisekarte h2 {
+        order: 1;
+    }
+
+    .pizza-list {
+        order: 2;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 15px;
+    }
+
+    .pizza-item {
+        max-width: 100%;
+        max-height: none;
+    }
+    .warenkorb-icon {
+        order: 3;
+        text-align: right;
+    }
+
+    .warenkorb-inhalt {
+        order: 3;
+        margin-left: 20px;
+    }
+}
